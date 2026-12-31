@@ -29,9 +29,9 @@ jobs:
       # renovate: datasource=python-version depName=python
       python-version: "3.13.2"
       # renovate: datasource=pypi depName=ruff versioning=pep440
-      ruff-version: "0.17.6"
+      ruff-version: "0.17.8"
       # renovate: datasource=pypi depName=poetry versioning=pep440
-      poetry-version: "2.5.2"
+      poetry-version: "2.5.4"
   # Need to keep this step separate until pypi trusted publishing supports reusable workflows: https://github.com/pypi/warehouse/issues/11096
   pypi:
     needs: ci
