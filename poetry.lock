@@ -3314,18 +3314,21 @@ pymysql = ["pymysql (<1) ; python_version < \"3\"", "pymysql ; python_version >=
 
 [[package]]
 name = "syrupy"
-version = "5.5.3"
+version = "8.0.2"
 description = "Pytest Snapshot Test Utility"
 optional = false
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "syrupy-5.5.3-py3-none-any.whl", hash = "sha256:0b260a0c9dad55e1fb83818973dc36fbc1aea3fd5381592f442a986686c4171a"},
-    {file = "syrupy-5.5.3.tar.gz", hash = "sha256:fa21e4ae77c89ec5abfca513338d8a7eb916da6618ca0f8db301476e0768e57a"},
+    {file = "syrupy-8.0.2-py3-none-any.whl", hash = "sha256:8f302b3bec94b0a4c7197b02ad7aefc4c416b94df827d9564ef4dd47dfcd3d86"},
+    {file = "syrupy-8.0.2.tar.gz", hash = "sha256:2dee10fc71fd9976a8c2ec25809482341700f713076180e600986a15832e3d16"},
 ]
 
 [package.dependencies]
 pytest = ">=8.0.0"
+
+[package.extras]
+visual = ["pillow (>=10.0.0)", "pixelmatch (>=0.3.0)"]
 
 [[package]]
 name = "tenacity"
@@ -3801,4 +3804,4 @@ light-curve = ["light-curve"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11, <4"
-content-hash = "d76863f7fc336512127bf834f1e295cac4803874ea26fbc93a33085980bcb443"
+content-hash = "4b7ce14393feb542ee2222353320c8f92d9d16bc68680d641b64a936aeaa7d58"
