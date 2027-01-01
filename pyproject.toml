@@ -42,7 +42,7 @@ dependencies = [
 [project.optional-dependencies]
 archive = ["ampel-ztf-archive (>=0.7.1,<0.8.0)"]
 healpix = ["healpy (>=1.19.0,<2.0.0)"]
-light-curve = ["light-curve (>=0.13.1,<0.14.0)"]
+light-curve = ["light-curve (>=0.14.0,<0.15.0)"]
 kafka = ["confluent-kafka (>=2.12.2,<3.0.0)"]
 fp = ["pandas", "planobs (>=0.7.3,<0.8.0)"]
 bayes = ["pandas", "planobs (>=0.7.3,<0.8.0)"]
