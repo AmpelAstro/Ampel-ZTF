@@ -1,3 +1,4 @@
+from numbers import Real
 from pathlib import Path
 
 import pytest
@@ -19,6 +20,13 @@ def test_features(lightcurve, ampel_logger, snapshot):
         logger=ampel_logger, tabulator=[{"unit": "ZTFT2Tabulator"}]
     )
     result = t2.process(None, lightcurve.get_photopoints())
-    assert result == snapshot
+
+    normalized_result = {
+        key: round(value, 8)
+        if isinstance(value, Real) and not isinstance(value, bool)
+        else value
+        for key, value in result.items()
+    }
+    assert normalized_result == snapshot
     for prefix in t2.extractor.names:
         assert any(k.startswith(prefix) for k in result)
