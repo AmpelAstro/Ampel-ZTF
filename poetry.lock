@@ -220,25 +220,25 @@ test = ["pytest-astropy", "pytest-mpl"]
 
 [[package]]
 name = "astropy"
-version = "8.0.1"
+version = "8.0.3"
 description = "Astronomy and astrophysics core library"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "astropy-8.0.1-cp311-abi3-macosx_10_9_x86_64.whl", hash = "sha256:24813c764d5ea111e7f716127121e22a0cfe233ca1eac2ed23c4a3848390610e"},
-    {file = "astropy-8.0.1-cp311-abi3-macosx_11_0_arm64.whl", hash = "sha256:222f0b9837e79fd3d101e6d4e4579e3aa98c490000bb01e35cd32fd3e3c12bf5"},
-    {file = "astropy-8.0.1-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:9a4044396c15969bb029b648521f7c25d294e982dbd23e7c2c7dd328178b8b98"},
-    {file = "astropy-8.0.1-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:fa11d56855e10107ea2231a6b6a33dbf1edbea6890adf34634c1f1d8f25c5a5a"},
-    {file = "astropy-8.0.1-cp311-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:5b482bc6c57c966e6c6234410a1d9afbcf92bcac858cf287812f8c99ddc3fafc"},
-    {file = "astropy-8.0.1-cp311-abi3-win32.whl", hash = "sha256:13a6ef59347a15c55406bb630e0d25d0248a179af84fae06a7ddb85a229065b2"},
-    {file = "astropy-8.0.1-cp311-abi3-win_amd64.whl", hash = "sha256:ee9024f2237243ebc98726f8eff2efbf201ea4e0bba1d21f6e2dee0cb499fbdf"},
-    {file = "astropy-8.0.1-cp311-abi3-win_arm64.whl", hash = "sha256:435e784f2cd9a4c31a03102e6ad27a51b901a8d5587bc78afe8d28e41eb44824"},
-    {file = "astropy-8.0.1.tar.gz", hash = "sha256:45ca31d5b91fa294cd590a4791a32db94de7f9c8a343155f4d5877baa82351da"},
+    {file = "astropy-8.0.3-cp311-abi3-macosx_10_9_x86_64.whl", hash = "sha256:864111c1a6c70af2aff0a371b8b09834d5cdc1b317f7ae087fe7be98241b7cda"},
+    {file = "astropy-8.0.3-cp311-abi3-macosx_11_0_arm64.whl", hash = "sha256:2aa1a29991f9c76dd5a337a2448b06a9e8c8e2be9c61bafafa3c1e2bad0130ae"},
+    {file = "astropy-8.0.3-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:817043eec088715251c935a913c81cebe06e7937d7b3eea1ff3844839641836c"},
+    {file = "astropy-8.0.3-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:9ca5ea49d7146fdbf53bb9052a01362f33314a102d8af412874c14e935a7e9ee"},
+    {file = "astropy-8.0.3-cp311-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:c96ba9c2522511808a1e844113fde109e0fb274f4e286d81fd064957053fdc1f"},
+    {file = "astropy-8.0.3-cp311-abi3-win32.whl", hash = "sha256:fbaf2c117031cf30f115241299a4a8eb21e8d2032826371f298b7ebf3f34d000"},
+    {file = "astropy-8.0.3-cp311-abi3-win_amd64.whl", hash = "sha256:a33f191dca8c6ecc1ab99f5dba4a30bdedefbb80cdcfe2414cb1fd8c12e9ef86"},
+    {file = "astropy-8.0.3-cp311-abi3-win_arm64.whl", hash = "sha256:9d2b88048874289105d753da6dfa9b753e12ab7a5cd6071bb4e8b51adc235fa0"},
+    {file = "astropy-8.0.3.tar.gz", hash = "sha256:ac61e25a291a45c1611e7d21cee42bd93484febafe3bc62ecb90d2f56aba9e3f"},
 ]
 
 [package.dependencies]
-astropy-iers-data = ">=0.2026.6.22.1.23.34"
+astropy-iers-data = ">=0.2026.10.19.0.52.1"
 numpy = ">=2.0"
 packaging = ">=25.0"
 pyerfa = ">=2.0.1.3"
@@ -250,25 +250,21 @@ docs = ["Jinja2 (>=3.1.3)", "astropy[recommended]", "dask[dataframe] (>=2024.8.0
 ipython = ["ipython (>=8.0.0)"]
 jupyter = ["astropy[ipython]", "ipydatagrid (>=1.1.13)", "ipykernel (>=6.16.0)", "ipywidgets (>=7.7.3)", "jupyter-core (>=4.11.2)", "pandas (>=2.2.2)"]
 recommended = ["matplotlib (>=3.8.4)", "narwhals (>=1.42.0)", "scipy (>=1.13)"]
-test = ["coverage (>=7.2.0)", "hypothesis (>=6.84.0)", "pytest (>=8.0.1)", "pytest-astropy (>=0.11.0)", "pytest-astropy-header (>=0.2.1)", "pytest-doctestplus (>=1.4.0)", "pytest-xdist (>=3.6.0)", "threadpoolctl (>=3.0.0)"]
+test = ["coverage (>=7.2.0)", "hypothesis (>=6.84.0)", "pytest (>=8.0.1)", "pytest-astropy-header (>=0.2.2)", "pytest-cov (>=2.3.1)", "pytest-doctestplus (>=1.4.0)", "pytest-filter-subpackage (>=0.2.0)", "pytest-remotedata (>=0.4.1)", "pytest-run-parallel (>=0.10.0)", "pytest-skip-slow (==1.1.0)", "pytest-xdist (>=3.6.0)", "threadpoolctl (>=3.0.0)"]
 test-all = ["array-api-strict (<2.4) ; python_version < \"3.12\"", "array-api-strict (>=1.0)", "astropy[all]", "astropy[test]", "numpy-quaddtype (>=0.2.2)", "objgraph (>=3.1.2)", "sgp4 (>=2.22)", "skyfield (>=1.42.0)"]
 typing = ["narwhals (>=1.42.0)", "pandas-stubs (>=2.0.2)", "scipy-stubs (>=1.14.1.6)"]
 
 [[package]]
 name = "astropy-iers-data"
-version = "0.2026.7.6.1.1.20"
+version = "0.2026.12.28.0.32.20"
 description = "IERS Earth Rotation and Leap Second tables for the astropy core package"
 optional = false
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "astropy_iers_data-0.2026.7.6.1.1.20-py3-none-any.whl", hash = "sha256:7aa50fa7f6d13258357d1e17fa97f3a8c2f04b9a7429d056e986a91cc46576a0"},
-    {file = "astropy_iers_data-0.2026.7.6.1.1.20.tar.gz", hash = "sha256:bc38de235802c9f006c8a04693706e2adcc9e7ac1cbf415dc042b5f0ac14f1f3"},
+    {file = "astropy_iers_data-0.2026.12.28.0.32.20-py3-none-any.whl", hash = "sha256:99eb69997d51dd81ec8667bc5645037ea9774cba26fa8d17a7fbcacbdb3f3857"},
+    {file = "astropy_iers_data-0.2026.12.28.0.32.20.tar.gz", hash = "sha256:3113920ea2d2150a1629241fb38904e10c249aea61f1468fd69e6bbf9336325a"},
 ]
-
-[package.extras]
-docs = ["pytest"]
-test = ["hypothesis", "pytest", "pytest-remotedata"]
 
 [[package]]
 name = "attrs"
@@ -624,79 +620,85 @@ markers = {main = "(extra == \"fp\" or extra == \"bayes\") and (platform_system 
 
 [[package]]
 name = "confluent-kafka"
-version = "2.16.0"
+version = "2.16.2"
 description = "Confluent's Python client for Apache Kafka"
 optional = true
-python-versions = ">=3.8"
+python-versions = ">=3.9"
 groups = ["main"]
 markers = "extra == \"kafka\""
 files = [
-    {file = "confluent_kafka-2.16.0-cp310-cp310-macosx_10_9_x86_64.whl", hash = "sha256:6220532af3ca81d4b8a7ffdb25e5917a79508f5876411fcafa3b2556bfe0babd"},
-    {file = "confluent_kafka-2.16.0-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:4f6763344ab26290d0d19abca585e69f271bcb59abc2dd06ff4d98be31c0ef2a"},
-    {file = "confluent_kafka-2.16.0-cp310-cp310-manylinux_2_28_aarch64.whl", hash = "sha256:f691b637f5eec6c98b3831e3bb029fac171152b672c1e9a619d97710dbdd4826"},
-    {file = "confluent_kafka-2.16.0-cp310-cp310-manylinux_2_28_s390x.whl", hash = "sha256:0727b30b3add4373aac176f3c439617927f8c4c26bd79e61d8fbece200029adc"},
-    {file = "confluent_kafka-2.16.0-cp310-cp310-manylinux_2_28_x86_64.whl", hash = "sha256:4a5d386a15c3ece475ed857d779ece77f8b2be3a4ac8fa3753d2711925d2b973"},
-    {file = "confluent_kafka-2.16.0-cp310-cp310-win_amd64.whl", hash = "sha256:c84ab57a35f537ebe52befb6f5ad573d0f92d3748edd2d0e2472a425253326d9"},
-    {file = "confluent_kafka-2.16.0-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:9169597f3dc8b999af6c9da5d192c660746890aa54b54a30cf8332fb27eaa2aa"},
-    {file = "confluent_kafka-2.16.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:4966665c9c2a7055c04940839c5b65c2dc594ca4daf54938487992ccc5678e0e"},
-    {file = "confluent_kafka-2.16.0-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:47db69d9a4f04a0b46f4ffca3742cfd6f8a8af341807391f95ac49445b329c89"},
-    {file = "confluent_kafka-2.16.0-cp311-cp311-manylinux_2_28_s390x.whl", hash = "sha256:9754c1d95552d7057b52e321aa94c68d23a6c4265a87235ad448f725b47da870"},
-    {file = "confluent_kafka-2.16.0-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:eda591e9ca6278e4c6fe0247ec8511801bb54d2837b98bd7b4fea14d28cac3c2"},
-    {file = "confluent_kafka-2.16.0-cp311-cp311-win_amd64.whl", hash = "sha256:852e5e9c5bea4ae65cd18a2dc8a419b4e587484ca96cea539341a87253a9870c"},
-    {file = "confluent_kafka-2.16.0-cp312-cp312-macosx_10_9_x86_64.whl", hash = "sha256:52bbb9e5352d1db6a4fc9132d831b6ae34c7a2cb2c38a4ce6b464ae3268b6f6a"},
-    {file = "confluent_kafka-2.16.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:d727998de5fdc305be99e5d32ffe1e66abaad4fba8588634f81519052aa0df31"},
-    {file = "confluent_kafka-2.16.0-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:0eabaccf63c08791db84d00e0ed800b9429a4765c0fa9cf462c3c64bc354a4b3"},
-    {file = "confluent_kafka-2.16.0-cp312-cp312-manylinux_2_28_s390x.whl", hash = "sha256:25226a4c3f8529cb86e057feab497edfedab9cee1f2f902e31fe0fc7e526be29"},
-    {file = "confluent_kafka-2.16.0-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:5b3adb61cfbde5eab27e0a46bdda6913ed70fb5bb716e7f78b8bf664e10781da"},
-    {file = "confluent_kafka-2.16.0-cp312-cp312-win_amd64.whl", hash = "sha256:abb386d796aa6cfd0276787b1e8570af82ee293cb77a8cbbb9b0f88d20f99eeb"},
-    {file = "confluent_kafka-2.16.0-cp313-cp313-macosx_13_0_arm64.whl", hash = "sha256:5b1638e74b51aba10184154b0a3cbc82647f0f17e14d9d0abaa2099b27863c1b"},
-    {file = "confluent_kafka-2.16.0-cp313-cp313-macosx_13_0_x86_64.whl", hash = "sha256:dceeec985d5c661a5c4bb6b16b5f0675da7a8c7e37af13f3bd70f4568aa1a74d"},
-    {file = "confluent_kafka-2.16.0-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:0ed7c45e685ccb98c98f3c0d3d73f92840ed85e0e625f1f6905b4368b27de4bf"},
-    {file = "confluent_kafka-2.16.0-cp313-cp313-manylinux_2_28_s390x.whl", hash = "sha256:8cc01eb5098291965cb40a627e53de60fbdfe0c09249b22ba92676618ccb2b3f"},
-    {file = "confluent_kafka-2.16.0-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:b19f5a57c751c924704d98f8415cbfd0b6aec44c43e6442564f8b2a9c44016a2"},
-    {file = "confluent_kafka-2.16.0-cp313-cp313-win_amd64.whl", hash = "sha256:3b00c1ea376d80288b03f36389d603c3d9fef9f62a5e180f48565ac1c6368004"},
-    {file = "confluent_kafka-2.16.0-cp314-cp314-macosx_13_0_arm64.whl", hash = "sha256:311744d99408842e158dfb00a4e5acd66af6334fb61d2db6c35d6946bbe6a047"},
-    {file = "confluent_kafka-2.16.0-cp314-cp314-macosx_13_0_x86_64.whl", hash = "sha256:4785b1d55c6e8e1594a05efbac45f265f50303e8057fc3bc64beb28bc5e602c3"},
-    {file = "confluent_kafka-2.16.0-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:a0a02f9a25b4b97854fd0f06e71c874f3581d734cd117257d6ca62a67a7c0ce9"},
-    {file = "confluent_kafka-2.16.0-cp314-cp314-manylinux_2_28_s390x.whl", hash = "sha256:b17d59272c8cbb188139cac3d22b95ef6b1e7b8df30df9b4a6a783c036291f82"},
-    {file = "confluent_kafka-2.16.0-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:2a7f85d4a433890e079c28159b9402054f1ef7e873a9c1f9ec85435963ee4159"},
-    {file = "confluent_kafka-2.16.0-cp314-cp314-win_amd64.whl", hash = "sha256:6ae9c086f1f2d41e86d5307dc782311cc3d885e9462ca45fe114eea71bcf4c88"},
-    {file = "confluent_kafka-2.16.0-cp314-cp314t-macosx_13_0_arm64.whl", hash = "sha256:fca48bb1b929b9cffae3109f43b1fab64bbfe0ffaada94372ffbcaf41668abe3"},
-    {file = "confluent_kafka-2.16.0-cp314-cp314t-macosx_13_0_x86_64.whl", hash = "sha256:f80963038fc284c042151bae9c7312b9236f9a17c271f7b33bfbff5b75d2ad84"},
-    {file = "confluent_kafka-2.16.0-cp314-cp314t-manylinux_2_28_aarch64.whl", hash = "sha256:e741b846bf3f04afac3724a759d4853c27e26a79cdc5f8b0bd2bb385291ea09b"},
-    {file = "confluent_kafka-2.16.0-cp314-cp314t-manylinux_2_28_s390x.whl", hash = "sha256:d3543790aa73a62a68c988c4f5e31e8d3eaedd03c88f4d20021681e54c43d419"},
-    {file = "confluent_kafka-2.16.0-cp314-cp314t-manylinux_2_28_x86_64.whl", hash = "sha256:8d56025d586601219b75485865ac2f5021a707d51e860e2fc8d8a53667731e9d"},
-    {file = "confluent_kafka-2.16.0-cp314-cp314t-win_amd64.whl", hash = "sha256:5a68941472a227d535a7daa62398167d3f44adb19374e62dc593fc47493b5a3b"},
-    {file = "confluent_kafka-2.16.0-cp38-cp38-macosx_10_9_x86_64.whl", hash = "sha256:f4e5478bdbbb44446f84514f8c7424dc75647d0bc8ce0fb1226f736dfe437901"},
-    {file = "confluent_kafka-2.16.0-cp38-cp38-macosx_11_0_arm64.whl", hash = "sha256:05cbbfb375e26b1e2c280d92f3aa1ff25e4be685aeeccd3ec153849ed6f9b6d8"},
-    {file = "confluent_kafka-2.16.0-cp38-cp38-manylinux_2_28_aarch64.whl", hash = "sha256:1196ee461fc7cf657471dd115bdfc6022c2eee2ed2643e0e6d8e078274362f39"},
-    {file = "confluent_kafka-2.16.0-cp38-cp38-manylinux_2_28_s390x.whl", hash = "sha256:2079066f605e67e218b33e700a4eae10aa1af3d29e81ef3d30df167d266d5e55"},
-    {file = "confluent_kafka-2.16.0-cp38-cp38-manylinux_2_28_x86_64.whl", hash = "sha256:744ede72cf012e93db53e1669080be0a0004444402767d511a803890fecd258c"},
-    {file = "confluent_kafka-2.16.0-cp38-cp38-win_amd64.whl", hash = "sha256:ec8ad27d7648b25bc2feb4e4f6029f5216076938f51f7b07f8c9deac433a53c0"},
-    {file = "confluent_kafka-2.16.0-cp39-cp39-macosx_10_9_x86_64.whl", hash = "sha256:e379f887cd80a19af1eb7748e53024b853aba7409d8dbb9b046de6d8a3204867"},
-    {file = "confluent_kafka-2.16.0-cp39-cp39-macosx_11_0_arm64.whl", hash = "sha256:a4ba8b27ceec20e46de5486b18b2d179f9ad414968a84162f9abfcc728f39674"},
-    {file = "confluent_kafka-2.16.0-cp39-cp39-manylinux_2_28_aarch64.whl", hash = "sha256:fd4961c17ccfb7e97bf3d8452fefa4163a66af1e079f21d43cf78b421767866b"},
-    {file = "confluent_kafka-2.16.0-cp39-cp39-manylinux_2_28_s390x.whl", hash = "sha256:dcc3b6a01e3c4faa05cc478086ddb0c005426becbd50c5776b455336b2365062"},
-    {file = "confluent_kafka-2.16.0-cp39-cp39-manylinux_2_28_x86_64.whl", hash = "sha256:3d4c127c84d80f626189bc66b1e67d44908ec2c18d99c0406bd5229d64f386b3"},
-    {file = "confluent_kafka-2.16.0-cp39-cp39-win_amd64.whl", hash = "sha256:c66ca37e106f89ad761e79f061cd810f3e56a11f7dd6b09c956cd9e54a12dae7"},
-    {file = "confluent_kafka-2.16.0.tar.gz", hash = "sha256:8268b8763a0c0503a99a55a9cac0132ed010932135d4222f67e2c804d1597508"},
+    {file = "confluent_kafka-2.16.2-cp310-cp310-macosx_10_9_x86_64.whl", hash = "sha256:9b95662ce1d8181d0c29a5c008434a3da7b3511f083695d238cc51ccf581e422"},
+    {file = "confluent_kafka-2.16.2-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:9ac54d68e98130c79074a8da93ba0e2c835e8cd02a997a831702875e38460808"},
+    {file = "confluent_kafka-2.16.2-cp310-cp310-manylinux_2_28_aarch64.whl", hash = "sha256:ed9c1f9ba85588882981a274d7158bc1020df2b21a5f774cd5e1a1a2492124d0"},
+    {file = "confluent_kafka-2.16.2-cp310-cp310-manylinux_2_28_s390x.whl", hash = "sha256:325ed677bbdde3b138302323d1b43e99f2553483f61760b917b33a7ebd3a2c67"},
+    {file = "confluent_kafka-2.16.2-cp310-cp310-manylinux_2_28_x86_64.whl", hash = "sha256:3ae6219de6c062b55712d877b096d3d18b1ba87c88dde9f4cbf9ef66b458914a"},
+    {file = "confluent_kafka-2.16.2-cp310-cp310-win_amd64.whl", hash = "sha256:7191d652275cfcc602756b9ffae466ba1dd735485e22c2e22e9733ad54f1ccc1"},
+    {file = "confluent_kafka-2.16.2-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:6d3ac62adb6f0a0169138ca372301e7f5e5b66fd09b74a927e75f21cb5058a66"},
+    {file = "confluent_kafka-2.16.2-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:19603a81b9bb193f43cd3c0503f7e189263df9b19a3d589bbaaab33b2a585057"},
+    {file = "confluent_kafka-2.16.2-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:dc47a5ce6e228f04f0e38841de50cf779e7934009d9746f4cbf7bbc06ca027fc"},
+    {file = "confluent_kafka-2.16.2-cp311-cp311-manylinux_2_28_s390x.whl", hash = "sha256:1b5f2906184334ebc8ab8b5ac3affa5ce0d4d47e5d05c2d08b887937accdab10"},
+    {file = "confluent_kafka-2.16.2-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:f4cae8bc8e5208def5cfe9ac07b85c934c07e5424011608b3bac713cbcc82c3e"},
+    {file = "confluent_kafka-2.16.2-cp311-cp311-win_amd64.whl", hash = "sha256:87d9a8ba824a38731f19013791d476bc157bec066b69027a487fb623a528e2f6"},
+    {file = "confluent_kafka-2.16.2-cp312-cp312-macosx_10_9_x86_64.whl", hash = "sha256:6183e0e6edae78f7aaa6d02b29c6043e8259ba04a389e7e00d7a66028d8cb561"},
+    {file = "confluent_kafka-2.16.2-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:9d047e8689754922d192687dc9ac2901992fde411ccd96a890e9ac940652eecd"},
+    {file = "confluent_kafka-2.16.2-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:27784bfe54fa5c2b5eb1a2214f8ec8462e15ec21dda7bf69c67b3d77621c9b19"},
+    {file = "confluent_kafka-2.16.2-cp312-cp312-manylinux_2_28_s390x.whl", hash = "sha256:ef03fbce43e4c6b66ca9395bd077645d219e41a125abc1c70079b049c6bb3305"},
+    {file = "confluent_kafka-2.16.2-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:ecbbe58ddc8a1c9cbcdb1db33ba2d8865c539f2fd8ffd2668900672b8df0aca8"},
+    {file = "confluent_kafka-2.16.2-cp312-cp312-win_amd64.whl", hash = "sha256:62e4f21e05340b10bb36fbf10e2a5ebc068a60de8cbe66739ba8d6b543b88ba3"},
+    {file = "confluent_kafka-2.16.2-cp313-cp313-macosx_13_0_arm64.whl", hash = "sha256:04a3815438be0daf575abb853d3761003e7651d50ff2820c6cebc92ffa43aff8"},
+    {file = "confluent_kafka-2.16.2-cp313-cp313-macosx_13_0_x86_64.whl", hash = "sha256:8791188dd46b585b358fbd1cbdc8071d1fa2da88f7d10a30f333c67901d48960"},
+    {file = "confluent_kafka-2.16.2-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:f369a3ac057506aa93f8699175d74474520a719673927d63427a0de3d0e805e0"},
+    {file = "confluent_kafka-2.16.2-cp313-cp313-manylinux_2_28_s390x.whl", hash = "sha256:b62b14714f5dd05a9dac58fe74d31d724befe1bd8d60a6c3898e8e4fe97dc948"},
+    {file = "confluent_kafka-2.16.2-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:66faaa9eb2160d6acde7e03900db7845c0e5e9e60e18de73dd728735a0d4fc36"},
+    {file = "confluent_kafka-2.16.2-cp313-cp313-win_amd64.whl", hash = "sha256:7555d6cb6584ecc34a8ad21bc985fe657348a999bc93eaf9c9dfaf2112a70cf9"},
+    {file = "confluent_kafka-2.16.2-cp314-cp314-macosx_13_0_arm64.whl", hash = "sha256:c548d219bab5640e1336457f36ab59a20b68a6a242ae8ab491b69e3d0e86ea42"},
+    {file = "confluent_kafka-2.16.2-cp314-cp314-macosx_13_0_x86_64.whl", hash = "sha256:e8da9733b3fcc9ddaeb0007c12364ba3d51ca4971d496c7625a2de60c438f3c4"},
+    {file = "confluent_kafka-2.16.2-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:ef4fdf64956ce260cfd86dbc7f9c9c94e2afcc08cf010e2efe1ae9e46cd2fbda"},
+    {file = "confluent_kafka-2.16.2-cp314-cp314-manylinux_2_28_s390x.whl", hash = "sha256:0373b5d35f6c89e9c38d2caa1e0e0a05ad369b8a2ae08c37820270d8b6181e7f"},
+    {file = "confluent_kafka-2.16.2-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:cc8126c986970c5e785ea4722d4c5a921e8cd8583ee73c40e63b26acaa481725"},
+    {file = "confluent_kafka-2.16.2-cp314-cp314-win_amd64.whl", hash = "sha256:94cfc1ed2bf307fd21fb4b8199489eb50db23b278747ed2f35d41e875c01c95c"},
+    {file = "confluent_kafka-2.16.2-cp314-cp314t-macosx_13_0_arm64.whl", hash = "sha256:6bd4fb153c47d16bbfd63f867ad7e46a72262c7b00e9a8ee46ab94f3d537991b"},
+    {file = "confluent_kafka-2.16.2-cp314-cp314t-macosx_13_0_x86_64.whl", hash = "sha256:871858b429a597d2e0bd8c87fc35ba06c771e158d6255f3ee500addd535c9645"},
+    {file = "confluent_kafka-2.16.2-cp314-cp314t-manylinux_2_28_aarch64.whl", hash = "sha256:77b30c654102b8439f3e45fc2e5c0bdc2c3b3b4f02d4fc871de04cc7e07633b9"},
+    {file = "confluent_kafka-2.16.2-cp314-cp314t-manylinux_2_28_s390x.whl", hash = "sha256:db9d4c0c812de0c516581013cdea4570011a0b39347ca710221ac7ddfaff1348"},
+    {file = "confluent_kafka-2.16.2-cp314-cp314t-manylinux_2_28_x86_64.whl", hash = "sha256:423be7bb580373e3ea345a672d6b30e4527a3cae5969fd139efaca36a48fc978"},
+    {file = "confluent_kafka-2.16.2-cp314-cp314t-win_amd64.whl", hash = "sha256:8c2cf5fb2f876958310ce8297fc1ce8a6b7077e8a6008398237741f768fe3b30"},
+    {file = "confluent_kafka-2.16.2-cp315-cp315-macosx_13_0_arm64.whl", hash = "sha256:a8d7124918941bc39f2ea9f9f135889aeb47591e01d33653ed33d4f78fafb69f"},
+    {file = "confluent_kafka-2.16.2-cp315-cp315-macosx_13_0_x86_64.whl", hash = "sha256:8f3184e35ea5e0e33855212e9525c254608952929003b784e59f9033625a8b2a"},
+    {file = "confluent_kafka-2.16.2-cp315-cp315-manylinux_2_28_aarch64.whl", hash = "sha256:e5951c1c162ad1df476023d4e299f2ffe6c2afcec04c57b001986093283030c4"},
+    {file = "confluent_kafka-2.16.2-cp315-cp315-manylinux_2_28_s390x.whl", hash = "sha256:9d95c451b4ab70f735655000d12524332279022b6bde06909b291ea2333ba154"},
+    {file = "confluent_kafka-2.16.2-cp315-cp315-manylinux_2_28_x86_64.whl", hash = "sha256:657e1bf9ecab2de318276f2742d7c9f986d6b35c33f527b17288b89672f17355"},
+    {file = "confluent_kafka-2.16.2-cp315-cp315-win_amd64.whl", hash = "sha256:aebec00f53244c51399c0a161b27ff877a362f1adcac598582614f45e7cc9916"},
+    {file = "confluent_kafka-2.16.2-cp315-cp315t-macosx_13_0_arm64.whl", hash = "sha256:48008a6f9659fb64934002c932190942ee8515723a5523319584b14ca547770e"},
+    {file = "confluent_kafka-2.16.2-cp315-cp315t-macosx_13_0_x86_64.whl", hash = "sha256:1cb830f7d0e0382f81ba59c59f12d456c452f98b90ba73a4fada57acc03d2cd4"},
+    {file = "confluent_kafka-2.16.2-cp315-cp315t-manylinux_2_28_aarch64.whl", hash = "sha256:7f240a1b7216450898965b8185fb2e545c968084c0b4e3a9c2d0fbdd6cb36fe7"},
+    {file = "confluent_kafka-2.16.2-cp315-cp315t-manylinux_2_28_s390x.whl", hash = "sha256:ac00584e99899565680d19951ee9a2f6d07af173b0d134a06a3f72c9dfc72d14"},
+    {file = "confluent_kafka-2.16.2-cp315-cp315t-manylinux_2_28_x86_64.whl", hash = "sha256:1de1b0807df76679281dc7887d8a18aaa3cd86a8673f665d49109396f16e044e"},
+    {file = "confluent_kafka-2.16.2-cp315-cp315t-win_amd64.whl", hash = "sha256:4871930a55bb5b2e785f08057716fb385aef0661ab08b5c179b86f9e2289cfec"},
+    {file = "confluent_kafka-2.16.2-cp39-cp39-macosx_10_9_x86_64.whl", hash = "sha256:98022d5528ec68fc2a0a3699d80a8433b4053632cc0062b64d92c637138824e2"},
+    {file = "confluent_kafka-2.16.2-cp39-cp39-macosx_11_0_arm64.whl", hash = "sha256:2cf2e3fead3fe6589eea23999051ef30ac869dada807358ddf13810511bf39e7"},
+    {file = "confluent_kafka-2.16.2-cp39-cp39-manylinux_2_28_aarch64.whl", hash = "sha256:3d528e949008a914a59f131ed58a21972a164dbe64134bf41ac16990a1c81cdd"},
+    {file = "confluent_kafka-2.16.2-cp39-cp39-manylinux_2_28_s390x.whl", hash = "sha256:acbb2cb8de1b9d19566fb3a0797a30de9844322f115267bb143dd0e3c2143500"},
+    {file = "confluent_kafka-2.16.2-cp39-cp39-manylinux_2_28_x86_64.whl", hash = "sha256:923c7c62f3138b861060e0b23cf259f8ed77d113b19bda65671ac3bccb9ef803"},
+    {file = "confluent_kafka-2.16.2-cp39-cp39-win_amd64.whl", hash = "sha256:2c7124e6b6e7ebdf82384c7595f6d154695879111b39040ee7d94abe39e2bc4e"},
+    {file = "confluent_kafka-2.16.2.tar.gz", hash = "sha256:18e15d76d1e43fb80c4574dc0ecb7aa5f7e6cfb72de6ef8340ca02f81fbd7b89"},
 ]
 
 [package.extras]
-all = ["async-timeout", "attrs", "attrs", "attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "avro (>=1.11.1,<2)", "avro (>=1.11.1,<2)", "azure-identity", "azure-identity", "azure-keyvault-keys", "azure-keyvault-keys", "black (>=24.0.0)", "boto3", "boto3 (>=1.35)", "boto3 (>=1.42.25)", "cachetools", "cachetools (>=5.5.0)", "cel-python (>=0.4.0)", "cel-python (>=0.4.0)", "certifi", "confluent-kafka", "fastapi", "fastavro (>=1.5.4,<1.8.0) ; python_version == \"3.7\"", "fastavro (>=1.5.4,<1.8.0) ; python_version == \"3.7\"", "fastavro (>=1.5.4,<2) ; python_version > \"3.7\"", "fastavro (>=1.5.4,<2) ; python_version > \"3.7\"", "flake8", "google-api-core", "google-api-core", "google-auth", "google-auth", "google-cloud-kms", "google-cloud-kms", "google-re2 (<1.1.20251105)", "googleapis-common-protos", "googleapis-common-protos", "hkdf (==0.0.3)", "hkdf (==0.0.3)", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "hvac", "hvac", "isort (>=5.13.0)", "jsonata-python", "jsonata-python", "jsonschema (>=4.18.0)", "jsonschema (>=4.18.0)", "mypy", "opentelemetry-distro", "opentelemetry-exporter-otlp", "pandoc", "pluggy (<1.6.0)", "protobuf", "protobuf", "psutil", "pydantic", "pytest", "pytest-asyncio", "pytest-httpx2 ; python_version >= \"3.10\"", "pytest-timeout", "pytest_cov", "pyyaml (>=6.0.0)", "pyyaml (>=6.0.0)", "requests", "requests", "requests-mock", "respx", "six", "sphinx", "sphinx-rtd-theme", "tink[gcpkms]", "tink[gcpkms]", "tomli ; python_version < \"3.11\"", "types-cachetools", "types-requests", "urllib3 (<3)", "uvicorn"]
-avro = ["attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "avro (>=1.11.1,<2)", "cachetools (>=5.5.0)", "certifi", "fastavro (>=1.5.4,<1.8.0) ; python_version == \"3.7\"", "fastavro (>=1.5.4,<2) ; python_version > \"3.7\"", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "requests"]
-dev = ["async-timeout", "attrs", "attrs", "attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "avro (>=1.11.1,<2)", "avro (>=1.11.1,<2)", "azure-identity", "azure-identity", "azure-keyvault-keys", "azure-keyvault-keys", "black (>=24.0.0)", "boto3", "boto3 (>=1.35)", "boto3 (>=1.42.25)", "cachetools", "cachetools (>=5.5.0)", "cel-python (>=0.4.0)", "cel-python (>=0.4.0)", "certifi", "confluent-kafka", "fastapi", "fastavro (>=1.5.4,<1.8.0) ; python_version == \"3.7\"", "fastavro (>=1.5.4,<1.8.0) ; python_version == \"3.7\"", "fastavro (>=1.5.4,<2) ; python_version > \"3.7\"", "fastavro (>=1.5.4,<2) ; python_version > \"3.7\"", "flake8", "google-api-core", "google-api-core", "google-auth", "google-auth", "google-cloud-kms", "google-cloud-kms", "google-re2 (<1.1.20251105)", "googleapis-common-protos", "googleapis-common-protos", "hkdf (==0.0.3)", "hkdf (==0.0.3)", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "hvac", "hvac", "isort (>=5.13.0)", "jsonata-python", "jsonata-python", "jsonschema (>=4.18.0)", "jsonschema (>=4.18.0)", "mypy", "pandoc", "pluggy (<1.6.0)", "protobuf", "protobuf", "pydantic", "pytest", "pytest-asyncio", "pytest-httpx2 ; python_version >= \"3.10\"", "pytest-timeout", "pytest_cov", "pyyaml (>=6.0.0)", "pyyaml (>=6.0.0)", "requests", "requests", "requests-mock", "respx", "six", "sphinx", "sphinx-rtd-theme", "tink[gcpkms]", "tink[gcpkms]", "tomli ; python_version < \"3.11\"", "types-cachetools", "types-requests", "urllib3 (<3)", "uvicorn"]
-docs = ["attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "avro (>=1.11.1,<2)", "azure-identity", "azure-keyvault-keys", "boto3 (>=1.35)", "cachetools (>=5.5.0)", "cel-python (>=0.4.0)", "certifi", "fastavro (>=1.5.4,<1.8.0) ; python_version == \"3.7\"", "fastavro (>=1.5.4,<2) ; python_version > \"3.7\"", "google-api-core", "google-auth", "google-cloud-kms", "google-re2 (<1.1.20251105)", "googleapis-common-protos", "hkdf (==0.0.3)", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "hvac", "jsonata-python", "jsonschema (>=4.18.0)", "pandoc", "protobuf", "pyyaml (>=6.0.0)", "requests", "sphinx", "sphinx-rtd-theme", "tink[gcpkms]", "tomli ; python_version < \"3.11\""]
+all = ["async-timeout", "attrs", "attrs", "attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "avro (>=1.11.1,<2)", "avro (>=1.11.1,<2)", "azure-identity", "azure-identity", "azure-keyvault-keys", "azure-keyvault-keys", "black (>=24.0.0)", "boto3", "boto3 (>=1.35)", "boto3 (>=1.42.25)", "cachetools", "cachetools (>=5.5.0)", "cel-python (>=0.4.0)", "cel-python (>=0.4.0)", "certifi (>=2026.10.19)", "confluent-kafka", "fastapi", "fastavro (>=1.5.4,<1.8.0) ; python_version == \"3.7\"", "fastavro (>=1.5.4,<1.8.0) ; python_version == \"3.7\"", "fastavro (>=1.5.4,<2) ; python_version > \"3.7\"", "fastavro (>=1.5.4,<2) ; python_version > \"3.7\"", "flake8", "google-api-core", "google-api-core", "google-auth", "google-auth", "google-cloud-kms", "google-cloud-kms", "google-re2 (<1.1.20251105)", "googleapis-common-protos", "googleapis-common-protos", "hkdf (==0.0.3)", "hkdf (==0.0.3)", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "hvac", "hvac", "isort (>=5.13.0)", "jsonata-python", "jsonata-python", "jsonschema (>=4.18.0)", "jsonschema (>=4.18.0)", "mypy", "opentelemetry-distro", "opentelemetry-exporter-otlp", "pandoc", "pluggy (<1.6.0)", "protobuf", "protobuf", "psutil", "pydantic", "pytest", "pytest-asyncio", "pytest-httpx2 ; python_version >= \"3.10\"", "pytest-timeout", "pytest_cov", "pyyaml (>=6.0.0)", "pyyaml (>=6.0.0)", "requests", "requests", "requests-mock", "respx", "six", "sphinx", "sphinx-rtd-theme", "tink[gcpkms]", "tink[gcpkms]", "tomli ; python_version < \"3.11\"", "types-cachetools", "types-requests", "urllib3 (<3)", "uvicorn"]
+avro = ["attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "avro (>=1.11.1,<2)", "cachetools (>=5.5.0)", "certifi (>=2026.10.19)", "fastavro (>=1.5.4,<1.8.0) ; python_version == \"3.7\"", "fastavro (>=1.5.4,<2) ; python_version > \"3.7\"", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "requests"]
+dev = ["async-timeout", "attrs", "attrs", "attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "avro (>=1.11.1,<2)", "avro (>=1.11.1,<2)", "azure-identity", "azure-identity", "azure-keyvault-keys", "azure-keyvault-keys", "black (>=24.0.0)", "boto3", "boto3 (>=1.35)", "boto3 (>=1.42.25)", "cachetools", "cachetools (>=5.5.0)", "cel-python (>=0.4.0)", "cel-python (>=0.4.0)", "certifi (>=2026.10.19)", "confluent-kafka", "fastapi", "fastavro (>=1.5.4,<1.8.0) ; python_version == \"3.7\"", "fastavro (>=1.5.4,<1.8.0) ; python_version == \"3.7\"", "fastavro (>=1.5.4,<2) ; python_version > \"3.7\"", "fastavro (>=1.5.4,<2) ; python_version > \"3.7\"", "flake8", "google-api-core", "google-api-core", "google-auth", "google-auth", "google-cloud-kms", "google-cloud-kms", "google-re2 (<1.1.20251105)", "googleapis-common-protos", "googleapis-common-protos", "hkdf (==0.0.3)", "hkdf (==0.0.3)", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "hvac", "hvac", "isort (>=5.13.0)", "jsonata-python", "jsonata-python", "jsonschema (>=4.18.0)", "jsonschema (>=4.18.0)", "mypy", "pandoc", "pluggy (<1.6.0)", "protobuf", "protobuf", "pydantic", "pytest", "pytest-asyncio", "pytest-httpx2 ; python_version >= \"3.10\"", "pytest-timeout", "pytest_cov", "pyyaml (>=6.0.0)", "pyyaml (>=6.0.0)", "requests", "requests", "requests-mock", "respx", "six", "sphinx", "sphinx-rtd-theme", "tink[gcpkms]", "tink[gcpkms]", "tomli ; python_version < \"3.11\"", "types-cachetools", "types-requests", "urllib3 (<3)", "uvicorn"]
+docs = ["attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "avro (>=1.11.1,<2)", "azure-identity", "azure-keyvault-keys", "boto3 (>=1.35)", "cachetools (>=5.5.0)", "cel-python (>=0.4.0)", "certifi (>=2026.10.19)", "fastavro (>=1.5.4,<1.8.0) ; python_version == \"3.7\"", "fastavro (>=1.5.4,<2) ; python_version > \"3.7\"", "google-api-core", "google-auth", "google-cloud-kms", "google-re2 (<1.1.20251105)", "googleapis-common-protos", "hkdf (==0.0.3)", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "hvac", "jsonata-python", "jsonschema (>=4.18.0)", "pandoc", "protobuf", "pyyaml (>=6.0.0)", "requests", "sphinx", "sphinx-rtd-theme", "tink[gcpkms]", "tomli ; python_version < \"3.11\""]
 examples = ["attrs", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "avro (>=1.11.1,<2)", "azure-identity", "azure-keyvault-keys", "boto3", "cachetools", "cel-python (>=0.4.0)", "confluent-kafka", "fastapi", "fastavro (>=1.5.4,<1.8.0) ; python_version == \"3.7\"", "fastavro (>=1.5.4,<2) ; python_version > \"3.7\"", "google-api-core", "google-auth", "google-cloud-kms", "googleapis-common-protos", "hkdf (==0.0.3)", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "hvac", "jsonata-python", "jsonschema (>=4.18.0)", "protobuf", "pydantic", "pyyaml (>=6.0.0)", "requests", "six", "tink[gcpkms]", "uvicorn"]
-json = ["attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "cachetools (>=5.5.0)", "certifi", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "jsonschema (>=4.18.0)"]
-json-fast = ["attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "cachetools (>=5.5.0)", "certifi", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "jsonschema (>=4.18.0)", "orjson (>=3.10)"]
+json = ["attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "cachetools (>=5.5.0)", "certifi (>=2026.10.19)", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "jsonschema (>=4.18.0)"]
+json-fast = ["attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "cachetools (>=5.5.0)", "certifi (>=2026.10.19)", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "jsonschema (>=4.18.0)", "orjson (>=3.10)"]
 oauthbearer-aws = ["boto3 (>=1.42.25)"]
-protobuf = ["attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "cachetools (>=5.5.0)", "certifi", "googleapis-common-protos", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "protobuf"]
-rules = ["attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "azure-identity", "azure-keyvault-keys", "boto3 (>=1.35)", "cachetools (>=5.5.0)", "cel-python (>=0.4.0)", "certifi", "google-api-core", "google-auth", "google-cloud-kms", "google-re2 (<1.1.20251105)", "hkdf (==0.0.3)", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "hvac", "jsonata-python", "pyyaml (>=6.0.0)", "tink[gcpkms]"]
-schema-registry = ["attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "cachetools (>=5.5.0)", "certifi", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\""]
-schemaregistry = ["attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "cachetools (>=5.5.0)", "certifi", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\""]
+protobuf = ["attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "cachetools (>=5.5.0)", "certifi (>=2026.10.19)", "googleapis-common-protos", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "protobuf"]
+rules = ["attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "azure-identity", "azure-keyvault-keys", "boto3 (>=1.35)", "cachetools (>=5.5.0)", "cel-python (>=0.4.0)", "certifi (>=2026.10.19)", "google-api-core", "google-auth", "google-cloud-kms", "google-re2 (<1.1.20251105)", "hkdf (==0.0.3)", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "hvac", "jsonata-python", "pyyaml (>=6.0.0)", "tink[gcpkms]"]
+schema-registry = ["attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "cachetools (>=5.5.0)", "certifi (>=2026.10.19)", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\""]
+schemaregistry = ["attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "cachetools (>=5.5.0)", "certifi (>=2026.10.19)", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\""]
 soaktest = ["opentelemetry-distro", "opentelemetry-exporter-otlp", "psutil"]
-tests = ["async-timeout", "attrs", "attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "avro (>=1.11.1,<2)", "azure-identity", "azure-keyvault-keys", "black (>=24.0.0)", "boto3 (>=1.35)", "boto3 (>=1.42.25)", "cachetools (>=5.5.0)", "cel-python (>=0.4.0)", "certifi", "fastavro (>=1.5.4,<1.8.0) ; python_version == \"3.7\"", "fastavro (>=1.5.4,<2) ; python_version > \"3.7\"", "flake8", "google-api-core", "google-auth", "google-cloud-kms", "google-re2 (<1.1.20251105)", "googleapis-common-protos", "hkdf (==0.0.3)", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "hvac", "isort (>=5.13.0)", "jsonata-python", "jsonschema (>=4.18.0)", "mypy", "pluggy (<1.6.0)", "protobuf", "pytest", "pytest-asyncio", "pytest-httpx2 ; python_version >= \"3.10\"", "pytest-timeout", "pytest_cov", "pyyaml (>=6.0.0)", "requests", "requests-mock", "respx", "tink[gcpkms]", "types-cachetools", "types-requests", "urllib3 (<3)"]
+tests = ["async-timeout", "attrs", "attrs (>=21.2.0)", "authlib (>=1.0.0) ; python_version < \"3.10\"", "authlib (>=1.8.0) ; python_version >= \"3.10\"", "avro (>=1.11.1,<2)", "azure-identity", "azure-keyvault-keys", "black (>=24.0.0)", "boto3 (>=1.35)", "boto3 (>=1.42.25)", "cachetools (>=5.5.0)", "cel-python (>=0.4.0)", "certifi (>=2026.10.19)", "fastavro (>=1.5.4,<1.8.0) ; python_version == \"3.7\"", "fastavro (>=1.5.4,<2) ; python_version > \"3.7\"", "flake8", "google-api-core", "google-auth", "google-cloud-kms", "google-re2 (<1.1.20251105)", "googleapis-common-protos", "hkdf (==0.0.3)", "httpx (>=0.26) ; python_version < \"3.10\"", "httpx2 (>=2.0) ; python_version >= \"3.10\"", "hvac", "isort (>=5.13.0)", "jsonata-python", "jsonschema (>=4.18.0)", "mypy", "pluggy (<1.6.0)", "protobuf", "pytest", "pytest-asyncio", "pytest-httpx2 ; python_version >= \"3.10\"", "pytest-timeout", "pytest_cov", "pyyaml (>=6.0.0)", "requests", "requests-mock", "respx", "tink[gcpkms]", "types-cachetools", "types-requests", "urllib3 (<3)"]
 
 [[package]]
 name = "contourpy"
@@ -923,52 +925,67 @@ wmi = ["wmi (>=1.5.1) ; sys_platform == \"win32\""]
 
 [[package]]
 name = "fastavro"
-version = "1.13.1"
+version = "1.16.0"
 description = "Fast read/write of AVRO files"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "fastavro-1.13.1-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha256:5678573fd7a01d7b91099e9aa5ceb4a12f94979b421a710ae079c07c6470c864"},
-    {file = "fastavro-1.13.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:a1b96aceb181a699dcadd1b0dad7026047ee62f606d1df36ca5a52acd4fe9dc3"},
-    {file = "fastavro-1.13.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:950f2e260f65c7e6135288c142b078d06d2f1c90fc52f91a14c08e5f8811bf06"},
-    {file = "fastavro-1.13.1-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:300a3c13dfa4ae7940224021dd5d41ea9fbad0a7bfa446e3f4176a969d18e596"},
-    {file = "fastavro-1.13.1-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:2c44e98f32f59478ff0636b0415859327775a62433c2a184541595fb806ef33c"},
-    {file = "fastavro-1.13.1-cp311-cp311-win_amd64.whl", hash = "sha256:59a3ade141eb59cf723bede90a7cce0b1f9d49c642fe19d34737b421ac385495"},
-    {file = "fastavro-1.13.1-cp311-cp311-win_arm64.whl", hash = "sha256:783d3fa1a0b1cf785893788b276e674f69824d104498f7aee2d80f5fb73f619e"},
-    {file = "fastavro-1.13.1-cp312-cp312-macosx_10_13_universal2.whl", hash = "sha256:6bc39e1b87893307df49c6117cb2525e216af02da6b292d78685396366a41205"},
-    {file = "fastavro-1.13.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:ffa4b0b942e3aa7e66cc97a1862a2da6a3fce3dbcbd17a9b4be6ff1c33c93976"},
-    {file = "fastavro-1.13.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:2f56a127d71e45083306d2650efff827cad0f4b0744dd42cb69c631d77943b1d"},
-    {file = "fastavro-1.13.1-cp312-cp312-musllinux_1_2_aarch64.whl", hash = "sha256:f4126ba2e1097e42e5f911f16efca9df62ec54d40c27e18ff304c017c32a8af9"},
-    {file = "fastavro-1.13.1-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:47ddd4d831eced3765b0f98d597bea8e07973b62be5aefce75ff7fc12fdb0f9e"},
-    {file = "fastavro-1.13.1-cp312-cp312-win_amd64.whl", hash = "sha256:0994c545a4e2038b6d0b3ca54214d9573024e659fc5e618c4577329c89b9e016"},
-    {file = "fastavro-1.13.1-cp312-cp312-win_arm64.whl", hash = "sha256:045af8ab8fec214e3ff6241fed32c5124582888d5dce1da3ef3fa48629bd25b2"},
-    {file = "fastavro-1.13.1-cp313-cp313-macosx_10_13_universal2.whl", hash = "sha256:9be0b06f90784f5e04bfb29a467c698ab1f88409c0db4821bbc4d86d583bc82a"},
-    {file = "fastavro-1.13.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:754a483d1f161545da76b3d6a3155b7e37477f1e149f00ccfff740d9ec5c143e"},
-    {file = "fastavro-1.13.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:e3d7e0850230a9af977184dd0677e2bc6341659835d55a73a2fa76c7d2d2d65e"},
-    {file = "fastavro-1.13.1-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:01810229c86dcec75da8cc08f18f509e7a1883681c5c83c69f85589998440624"},
-    {file = "fastavro-1.13.1-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:46ff9c48be24798e1926eaa3733f80967439cd7f1c7514e32c64714cb6c405d9"},
-    {file = "fastavro-1.13.1-cp313-cp313-win_amd64.whl", hash = "sha256:bf36a4391f62b3c8292ff8461def7192738eb9311edd26c6d730788e92ee2560"},
-    {file = "fastavro-1.13.1-cp313-cp313-win_arm64.whl", hash = "sha256:deab9d233ca9e3b03021c5b87a7807a1986a0375ef64975cbee9ad104e7eb3ea"},
-    {file = "fastavro-1.13.1-cp314-cp314-macosx_10_15_universal2.whl", hash = "sha256:9f53c6e3179ef6c35724e5193c69bda85d001d987bbfb487a171fa04f526bd7c"},
-    {file = "fastavro-1.13.1-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:8ceecd6896adbc57c9e59ee3295c8016ae372f17df9787c4d1ba5a73209d723a"},
-    {file = "fastavro-1.13.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:28305b4e0764f362cffe5bb6993021d584c050d49256f153d1f46ee4fb188ba8"},
-    {file = "fastavro-1.13.1-cp314-cp314-musllinux_1_2_aarch64.whl", hash = "sha256:0723398cd2b246a47bb6f44cb8230f158391c59e998f79687ba256cfa37127d7"},
-    {file = "fastavro-1.13.1-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:a06d21d9ef55a9ab56eb869713ee88371b05da9fd9600a44170649eab71c6310"},
-    {file = "fastavro-1.13.1-cp314-cp314-win_amd64.whl", hash = "sha256:aef0ba9b7b9c0b6febeb4c14da9f13957dc02bc522ca4ab01d226c4d0dcde08a"},
-    {file = "fastavro-1.13.1-cp314-cp314-win_arm64.whl", hash = "sha256:d596200f71c5706e931708ab4cb6f39decbdebe660453c54707a36e7a66b4aba"},
-    {file = "fastavro-1.13.1-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:db65955d681266091392756ea80728b7f002e038b0c45f88873897b95c7963a0"},
-    {file = "fastavro-1.13.1-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:3fbe18a47dc1ea35bcdf01c16b7c9fe0dbeb22aa0e57e75d8c4dcd7b57395ea6"},
-    {file = "fastavro-1.13.1-cp314-cp314t-musllinux_1_2_aarch64.whl", hash = "sha256:7db91731ae8f77e638525245a5b74c673c6ef1b1d3b1e64b91a5232cb4e34f6e"},
-    {file = "fastavro-1.13.1-cp314-cp314t-musllinux_1_2_x86_64.whl", hash = "sha256:78251e44f96079b1d884b1977eeadee5a18b32098a42aa950a6914e5b6ec6e16"},
-    {file = "fastavro-1.13.1-cp315-cp315-macosx_10_15_universal2.whl", hash = "sha256:3fd052bf63c097a34da732eba9f4eea179ae1104664e58c2404b48768b3d550f"},
-    {file = "fastavro-1.13.1-cp315-cp315-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:73fc8234e0dd162b69374bb66bbfb37dd6eac48d4e43c4c8609d2ffafb92797f"},
-    {file = "fastavro-1.13.1-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:142e97f126358d910fc1d54742f8129f7c8ddee5d6c6c2da4ac8440483d03964"},
-    {file = "fastavro-1.13.1-cp315-cp315-musllinux_1_2_aarch64.whl", hash = "sha256:8f12f7f8154fbae11bad499ad93fbff08764c390acd43461ca4f7dc7807925b8"},
-    {file = "fastavro-1.13.1-cp315-cp315-musllinux_1_2_x86_64.whl", hash = "sha256:ffa147df1278b8a849586da1f2b520e856e78ea797edc4c974c8bb1e6b4bfd66"},
-    {file = "fastavro-1.13.1-cp315-cp315-win_amd64.whl", hash = "sha256:90049246bc000da01715194e038da1121a24288c702a8482cc660069a41aacba"},
-    {file = "fastavro-1.13.1-cp315-cp315-win_arm64.whl", hash = "sha256:f59980a60ecc1bce5a9a0f95116bd05928936514f199e127770b7afc7d423842"},
-    {file = "fastavro-1.13.1.tar.gz", hash = "sha256:6f05aa2539bf7a19e9eb3bdaf6580c4d0f082a8230f641eaf9c84e4bcf0e6bc4"},
+    {file = "fastavro-1.16.0-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha256:20d2e03457bc8934dd0b285a3698d0a13ecf84a8c4af75a56d7ee35dda1d87ef"},
+    {file = "fastavro-1.16.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:263123873e21becd828e029367e303137b232f1f2b96c98618799793700b6ba9"},
+    {file = "fastavro-1.16.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:8c96b6ffa600d4c8f62bb7fdeb037ad864e587ac2b5e30e94b94e2614399f823"},
+    {file = "fastavro-1.16.0-cp311-cp311-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:b6c4d8fbdb58fdc4c4d64a546a282dac5ac48df261ca0757821d0be6b40126fa"},
+    {file = "fastavro-1.16.0-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:7505c72e6559a1bf89def4bf1767511982d8ffa20c7b086dde47bd8ea4a28fa5"},
+    {file = "fastavro-1.16.0-cp311-cp311-musllinux_1_2_riscv64.whl", hash = "sha256:c1f8838579f5e46161e1d5ac0097d962eb26d4c08811c3133087eac1a2f8c612"},
+    {file = "fastavro-1.16.0-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:e7f6ff2c470ccdd4957c466c949b5215e2594621c41951d52ac48ddb129ebc5e"},
+    {file = "fastavro-1.16.0-cp311-cp311-win_amd64.whl", hash = "sha256:e5bffd9daf7dd47ff12bc9f588a1adc8038fba9fcf74cce5d73400d128c71461"},
+    {file = "fastavro-1.16.0-cp311-cp311-win_arm64.whl", hash = "sha256:9311c7798d620ef6b3e80210a680eb9ac0c5eb9a41f2a8718bedd80076021f32"},
+    {file = "fastavro-1.16.0-cp312-cp312-macosx_10_13_universal2.whl", hash = "sha256:656607ab75045e84274e798080ed54c590ecc493aa151a5dcd5979d80c762722"},
+    {file = "fastavro-1.16.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:0d82035c9c4271b023449a4ca4b084b58388a5bed000e7e5e3ae7bf779958968"},
+    {file = "fastavro-1.16.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:cfee64483b2201a434ce66f54d9ad82e7d150aa4488417d2b9ec891d443bb96e"},
+    {file = "fastavro-1.16.0-cp312-cp312-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:5974aeb35e8c04dbc47993bc14354aa98d772e21a4bdb0cd0f966ce492e94ffa"},
+    {file = "fastavro-1.16.0-cp312-cp312-musllinux_1_2_aarch64.whl", hash = "sha256:f3a05c8b101991c1b116f9f4ebcf84c84e8969b5f1c3f37d3b12590d949339b9"},
+    {file = "fastavro-1.16.0-cp312-cp312-musllinux_1_2_riscv64.whl", hash = "sha256:d0ddd8c945b8de995d79f172737b9f8a90be67c43694e3642a6f3af62839f889"},
+    {file = "fastavro-1.16.0-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:7a1d7cf081aa47148b162eb2455978b8bb438f7bea743971ccc80b23c7abc707"},
+    {file = "fastavro-1.16.0-cp312-cp312-win_amd64.whl", hash = "sha256:d54156186757aca18d03f9d62f12270271af69d71dd770f59f43004425542790"},
+    {file = "fastavro-1.16.0-cp312-cp312-win_arm64.whl", hash = "sha256:1a8d6ad1722b5e398f498c7b465c61c2f33bb3c9dfe42368cc8b96369b2ca6bc"},
+    {file = "fastavro-1.16.0-cp313-cp313-macosx_10_13_universal2.whl", hash = "sha256:8dd600a7fdd37a461066845bda9f8f610e7f05996ccab0c3430e46c9490802ad"},
+    {file = "fastavro-1.16.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:b8197e792407869977a605742f1ecd15b6876f4b6893678095e4349a1b6e8fe7"},
+    {file = "fastavro-1.16.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:f5c9b315b6c62c42d6d34b8b1cc4e3641d0fc0ac2f22f2c4321dbb40889e199c"},
+    {file = "fastavro-1.16.0-cp313-cp313-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:b889e1e8834087a7d3f0f93b0cc99bcb7885ed25acf7709c871fc54d91f55c71"},
+    {file = "fastavro-1.16.0-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:0adf47e2dcb09a864ccded192907fe89e3ce0863b742ce55333736fd0080c814"},
+    {file = "fastavro-1.16.0-cp313-cp313-musllinux_1_2_riscv64.whl", hash = "sha256:5a4067d879067813f8c95709d8914dfa1be15298cf5702db66309e323a2048e5"},
+    {file = "fastavro-1.16.0-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:e61fea4b4967f4f87616afb250e8195c42e3e5fa1816f09cfd20408546bad711"},
+    {file = "fastavro-1.16.0-cp313-cp313-win_amd64.whl", hash = "sha256:54b59a7067e12491fec8df9ab91ef11192597ffecb457ae6b5027a2c5a0b0cef"},
+    {file = "fastavro-1.16.0-cp313-cp313-win_arm64.whl", hash = "sha256:73229213f92cc0e4f1631c3a3277ae2a813ec6c9c52f4ecbaa94b70718f7876a"},
+    {file = "fastavro-1.16.0-cp314-cp314-macosx_10_15_universal2.whl", hash = "sha256:8bee6bc363ffa4b1de982874fd603f3ec538187910534167f97d1067a309306c"},
+    {file = "fastavro-1.16.0-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:ede6ca901a8aab2ace37abcf56f94ce238d5154f835513fe6e506c277702daa1"},
+    {file = "fastavro-1.16.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:9500492ff46411597b64929708934f0cdda33b9fb6d7e90588a84a2b0bc8ad5c"},
+    {file = "fastavro-1.16.0-cp314-cp314-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:8ab14ebf6588e32893dd62238ad506a21927c25f875386a3c16c15d80bc5e6ef"},
+    {file = "fastavro-1.16.0-cp314-cp314-musllinux_1_2_aarch64.whl", hash = "sha256:6020a0c8f48741033f01447173ed9a787c252b4506aec1dc2945ab8d73b656eb"},
+    {file = "fastavro-1.16.0-cp314-cp314-musllinux_1_2_riscv64.whl", hash = "sha256:06a7d8d962f23d821223a96dcdf808ba6816fdf80381db2be6dfd44bbcd89e4b"},
+    {file = "fastavro-1.16.0-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:01fceec2fb433fb61c5e02729852db39938973d83e0035fa924cf00ec7933225"},
+    {file = "fastavro-1.16.0-cp314-cp314-win_amd64.whl", hash = "sha256:180c6ee7b76c3ae75b1fa9768fdedbc9d3b8a57c12aa2d7bafd0e7d7390d711e"},
+    {file = "fastavro-1.16.0-cp314-cp314-win_arm64.whl", hash = "sha256:69431428074d08ba532e88cf2fca7a32c11a4dd80121d038f5de35fe5f05b851"},
+    {file = "fastavro-1.16.0-cp314-cp314t-macosx_10_15_universal2.whl", hash = "sha256:be913875bbc84a76420dcff5865b18eef89fa373d70c487b9299d0f583adae84"},
+    {file = "fastavro-1.16.0-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:a8fd98f7170eb4e66ec28d3c23350cbfd299019831c4bba1235d21d28b4fd237"},
+    {file = "fastavro-1.16.0-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:9dec1b26923d4aa83801405b7895bb2eddc15979b68ae12d1300c41fcce38ef1"},
+    {file = "fastavro-1.16.0-cp314-cp314t-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:d380aa873afe7223cf6151145cc78c7928f829cf17ace4fe48d34307a712ae8c"},
+    {file = "fastavro-1.16.0-cp314-cp314t-musllinux_1_2_aarch64.whl", hash = "sha256:b27128ee657a676f7f0f5898ca3d5392013b3439a5668efb18b009d2deb97ec9"},
+    {file = "fastavro-1.16.0-cp314-cp314t-musllinux_1_2_riscv64.whl", hash = "sha256:722f717e1145ad3e5ad2e34f1178349c8018b16c10037935645fde00a8b18eff"},
+    {file = "fastavro-1.16.0-cp314-cp314t-musllinux_1_2_x86_64.whl", hash = "sha256:82f32f2c24fc117d9233a86d863c79eee400a8637353c073941dc28f20c6360f"},
+    {file = "fastavro-1.16.0-cp314-cp314t-win_amd64.whl", hash = "sha256:2a61ba60764fe303ba898fb30a896a968b3055fc24e69cec853820d596a115fb"},
+    {file = "fastavro-1.16.0-cp314-cp314t-win_arm64.whl", hash = "sha256:172cff66e31d29a7b0efe1f80e59ace3964936679282411b57d9c7259a9aee9a"},
+    {file = "fastavro-1.16.0-cp315-cp315-macosx_10_15_universal2.whl", hash = "sha256:9adb84665366f90848325412d4f3576ad288cf25043ad8f31e86b21793f4830c"},
+    {file = "fastavro-1.16.0-cp315-cp315-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:9af63ae0dc714402540aea03a8d0d5827c3c2e40dc62b13454192ce40c2e1857"},
+    {file = "fastavro-1.16.0-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:9dce6b34bde208a3462c1275b7509b01c49c7fd4a53bb0d8f8ffb5f611e3c8ba"},
+    {file = "fastavro-1.16.0-cp315-cp315-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:2de8c94bb78490e6033c6af3d9fb226b13d48aed7a729ff4920957160d448181"},
+    {file = "fastavro-1.16.0-cp315-cp315-musllinux_1_2_aarch64.whl", hash = "sha256:f9bb1b4a967694c27260512b23328fbaab2c8cb0a2e23619158a05838d6ef45e"},
+    {file = "fastavro-1.16.0-cp315-cp315-musllinux_1_2_riscv64.whl", hash = "sha256:e96e85b96f09c63c934757839e32ef61a9af79332c51fbcb4d4bd49771f5626f"},
+    {file = "fastavro-1.16.0-cp315-cp315-musllinux_1_2_x86_64.whl", hash = "sha256:9fdae5e22e90c8a80d11e57e4dbad2a2dc4b692b5cf28d9049fddca42ce0b10d"},
+    {file = "fastavro-1.16.0-cp315-cp315-win_amd64.whl", hash = "sha256:6b7a64715575e4da33fc27a0d8453c148adc3ef374870cadaea0a438cc233589"},
+    {file = "fastavro-1.16.0-cp315-cp315-win_arm64.whl", hash = "sha256:f4888add9c99cffe5149795be3ac7457b0960c89196166f7d88fc4291b185d16"},
+    {file = "fastavro-1.16.0.tar.gz", hash = "sha256:a727ceec9b80de5d3ac19b3d890c070549a5789044e5f2ff62a8633a4d139c2a"},
 ]
 
 [package.extras]
@@ -1519,21 +1536,21 @@ mypy_extensions = ">=1.2.0"
 
 [[package]]
 name = "light-curve"
-version = "0.13.3"
+version = "0.14.0"
 description = "Feature extractor from noisy time series"
 optional = true
 python-versions = ">=3.10"
 groups = ["main"]
 markers = "extra == \"light-curve\""
 files = [
-    {file = "light_curve-0.13.3-cp310-abi3-macosx_14_0_arm64.whl", hash = "sha256:efc85c129a1f91bf5ff3452c5ca918be8097b5724e2f423c79b2718b2a22a3ff"},
-    {file = "light_curve-0.13.3-cp310-abi3-macosx_15_0_x86_64.whl", hash = "sha256:65ab59c4431e5be8f006b9c58c87353eb5439d540bb83a61867027bda1f1aec1"},
-    {file = "light_curve-0.13.3-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:ac2dd4a169df57686f110646225a39d428cfc6b91f61137b415d9928052d2548"},
-    {file = "light_curve-0.13.3-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:029dd601e65be4903e589821c14d062e2a52e5cd3f55777477eaa965b375cd49"},
-    {file = "light_curve-0.13.3-cp310-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:52cb15067ddee267f41f6ab77c6756648781fda9132f3be7058e86ebd1cef5c0"},
-    {file = "light_curve-0.13.3-cp310-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:80cc5e0a5411768f50dc7dcbb4096274cf6620bd98c397aef6af51a6bc017a6b"},
-    {file = "light_curve-0.13.3-cp310-abi3-win_amd64.whl", hash = "sha256:99fe1fe5198e4c8aa70b9cfe0c56cc7aa38b0c8132039277a4a79393cd76eacd"},
-    {file = "light_curve-0.13.3.tar.gz", hash = "sha256:e8883064f577a600c781348be76f097e10595841080ba7b43d2944f3fbcefc56"},
+    {file = "light_curve-0.14.0-cp310-abi3-macosx_15_0_arm64.whl", hash = "sha256:5c27671fde376da5935ca7d80ba33ea2fe0fac1d62b5f7571763b9cecc8a56d6"},
+    {file = "light_curve-0.14.0-cp310-abi3-macosx_15_0_x86_64.whl", hash = "sha256:5136bcbac0986f1d8b4ac1c8c8dd225a0a9298a3c9cd32ff08eb324851a48b7d"},
+    {file = "light_curve-0.14.0-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:7d1d0fdf8ec4c02452ae5c0180f07441465862a61d9cdf0b378a1539020e6c25"},
+    {file = "light_curve-0.14.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:bb2e265de16f970e65d205d02318799de381e35314650fa0468ae0c0fc018227"},
+    {file = "light_curve-0.14.0-cp310-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:6d3a2282d25319ea30f49c4e8531a554e18685ea2880a82d7f5429dfe3a4419d"},
+    {file = "light_curve-0.14.0-cp310-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:23b36cd286c0d3134fb3fb920c2b7e2f40ddbe9aef11a8eca0fcbdade65c1cc8"},
+    {file = "light_curve-0.14.0-cp310-abi3-win_amd64.whl", hash = "sha256:33c20281f580bcf2b9f6945c19293e42167042e86a5cd6a22fb4bd66db9e638a"},
+    {file = "light_curve-0.14.0.tar.gz", hash = "sha256:cb2103b4a873ae798a8ed9408bd7e9ce45340c36598c3b169545d5ca701aff26"},
 ]
 
 [package.dependencies]
@@ -3081,6 +3098,7 @@ description = "Fundamental algorithms for scientific computing in Python"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
+markers = "python_version < \"3.15\""
 files = [
     {file = "scipy-1.17.1-cp311-cp311-macosx_10_14_x86_64.whl", hash = "sha256:1f95b894f13729334fb990162e911c9e5dc1ab390c58aa6cbecb389c5b5e28ec"},
     {file = "scipy-1.17.1-cp311-cp311-macosx_12_0_arm64.whl", hash = "sha256:e18f12c6b0bc5a592ed23d3f7b891f68fd7f8241d69b7883769eb5d5dfb52696"},
@@ -3152,6 +3170,86 @@ numpy = ">=1.26.4,<2.7"
 dev = ["click (<8.3.0)", "cython-lint (>=0.12.2)", "mypy (==1.10.0)", "pycodestyle", "ruff (>=0.12.0)", "spin", "types-psutil", "typing_extensions"]
 doc = ["intersphinx_registry", "jupyterlite-pyodide-kernel", "jupyterlite-sphinx (>=0.19.1)", "jupytext", "linkify-it-py", "matplotlib (>=3.5)", "myst-nb (>=1.2.0)", "numpydoc", "pooch", "pydata-sphinx-theme (>=0.15.2)", "sphinx (>=5.0.0,<8.2.0)", "sphinx-copybutton", "sphinx-design (>=0.4.0)", "tabulate"]
 test = ["Cython", "array-api-strict (>=2.3.1)", "asv", "gmpy2", "hypothesis (>=6.30)", "meson", "mpmath", "ninja ; sys_platform != \"emscripten\"", "pooch", "pytest (>=8.0.0)", "pytest-cov", "pytest-timeout", "pytest-xdist", "scikit-umfpack", "threadpoolctl"]
+
+[[package]]
+name = "scipy"
+version = "1.18.1"
+description = "Fundamental algorithms for scientific computing in Python"
+optional = false
+python-versions = ">=3.12"
+groups = ["main"]
+markers = "python_version >= \"3.14\""
+files = [
+    {file = "scipy-1.18.1-cp312-cp312-macosx_10_15_x86_64.whl", hash = "sha256:457fd7a2a8edeb044ab6ffbc0aa03ff6cd18491356e5e0c834d76ce621b916d1"},
+    {file = "scipy-1.18.1-cp312-cp312-macosx_12_0_arm64.whl", hash = "sha256:e708533e8b2ae2497d65346538a7dcc92814410b25b81432eac66de0f2af8265"},
+    {file = "scipy-1.18.1-cp312-cp312-macosx_14_0_arm64.whl", hash = "sha256:7bbf207c4453ce1ad2e00b17313852b33310b83090c2311bdaf97f93c0380d12"},
+    {file = "scipy-1.18.1-cp312-cp312-macosx_14_0_x86_64.whl", hash = "sha256:78c0665edead396b1abb4897c41a5c1d9bf090c8a637a4c20a61678e0a264e66"},
+    {file = "scipy-1.18.1-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:3c085faa2cfa879c5141df483f836f4d691045a078224a670fa570fa01612d89"},
+    {file = "scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:f55fa87b6c612ecd6b058f167c53231b1d14e412efe361d3d6e38b3631c73218"},
+    {file = "scipy-1.18.1-cp312-cp312-musllinux_1_2_aarch64.whl", hash = "sha256:c35d74ce0e193ff740c2f2be2ac913ddc232fe6c1ff40b26cfecb9c670c63314"},
+    {file = "scipy-1.18.1-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:d2924a03db38dc2e848bca2fe9f077dafb891480b91a00a0963a8cf86dfc31c1"},
+    {file = "scipy-1.18.1-cp312-cp312-win_amd64.whl", hash = "sha256:5e4d44984abc0020154ea81b247adeddcc3ac5527b975ff798bd1ba0adc513c2"},
+    {file = "scipy-1.18.1-cp312-cp312-win_arm64.whl", hash = "sha256:d65d448389b8436493abcf629cc94ad0cf32aecaf06e1acca1de53cc795f2f12"},
+    {file = "scipy-1.18.1-cp313-cp313-macosx_10_15_x86_64.whl", hash = "sha256:3ab3523da44749156e1f68b464dc56af11ae4cbc5c739a49d05f32b982eca9f3"},
+    {file = "scipy-1.18.1-cp313-cp313-macosx_12_0_arm64.whl", hash = "sha256:e6fb6a55cc0ba97b59a1f288fb86dc6fce8bdfc0fffcbfd015e3a954bf2a2d93"},
+    {file = "scipy-1.18.1-cp313-cp313-macosx_14_0_arm64.whl", hash = "sha256:ea324d9dd34c38bfb9bec8ca4d1b407db97dbb74029f566b8e322b1b6fe56fe6"},
+    {file = "scipy-1.18.1-cp313-cp313-macosx_14_0_x86_64.whl", hash = "sha256:75b00eb8fb802090aa903f4ea1c7f5a584779f967361e68b7e98e531cc2d7174"},
+    {file = "scipy-1.18.1-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:d416b16cccfd70fbf62400e84d0bb2f4e6af519a45557f1692c749b37f14b315"},
+    {file = "scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:fdaf5ea890a6183d0565f51a61799d67081bd5b1cf03c5f4b3fd3732108625c9"},
+    {file = "scipy-1.18.1-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:c825cef2f49e46753726a7181a8e199804a912b29519ada542c6ebc654951899"},
+    {file = "scipy-1.18.1-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:e3b417bf8c2c7c16e8f58ad91db17783ec911ac16e7b50eb6eab6e809b4f5b07"},
+    {file = "scipy-1.18.1-cp313-cp313-win_amd64.whl", hash = "sha256:559ed65f60c1af5a03f3912605a1b5114f522c7c32fb23c3376ae8f03219fe28"},
+    {file = "scipy-1.18.1-cp313-cp313-win_arm64.whl", hash = "sha256:cd479fc04dd9401e3b4f49e76518768ef99c4f517a98c284eb091fd725719adf"},
+    {file = "scipy-1.18.1-cp314-cp314-macosx_10_15_x86_64.whl", hash = "sha256:83de5453a7799afc9048b4616bd085cef126e36412f0ea2f6370c36a2a3a51e7"},
+    {file = "scipy-1.18.1-cp314-cp314-macosx_12_0_arm64.whl", hash = "sha256:9554bcc6d715ee87a633a3cc8e7703c6628b100dd29cb8a2efc4c0533c7ff729"},
+    {file = "scipy-1.18.1-cp314-cp314-macosx_14_0_arm64.whl", hash = "sha256:011413b7426b75012840e35649e00fe0a2c3bae89fed433876e3a99251572efc"},
+    {file = "scipy-1.18.1-cp314-cp314-macosx_14_0_x86_64.whl", hash = "sha256:88f0e784020649f88ea48c9f5ddfa403bf9205820667c0914740b392035afb82"},
+    {file = "scipy-1.18.1-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:2d3ab0e8c69a17dd3559eab8cbb88f258e285c94d572c2719033f90f83290c89"},
+    {file = "scipy-1.18.1-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:ac0333bdf38309aa3dcbe7e3fa7ea29e7a2c37c6ea306a757b700ded8e4596ad"},
+    {file = "scipy-1.18.1-cp314-cp314-musllinux_1_2_aarch64.whl", hash = "sha256:911de823097db8b63f034299d12662db93344e6ffa0b881cbb57748974b70168"},
+    {file = "scipy-1.18.1-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:95298364e251be3e60249facbeeca03631d3bb7584f85879516ec55ac717b81f"},
+    {file = "scipy-1.18.1-cp314-cp314-win_amd64.whl", hash = "sha256:78a0d7c918e74a232394117160e7e3db503377572a45bcef8826e4ab8a35feba"},
+    {file = "scipy-1.18.1-cp314-cp314-win_arm64.whl", hash = "sha256:cbf38d043c1aa4ab306e1ada6ab6eddacc3322a20b7af1b30bc93254b366fe09"},
+    {file = "scipy-1.18.1-cp314-cp314t-macosx_10_15_x86_64.whl", hash = "sha256:0fcb3c93519f27bb4f0c4b0f7802cdcaca7fcf93267b75edda2e9f4e8a55cbd7"},
+    {file = "scipy-1.18.1-cp314-cp314t-macosx_12_0_arm64.whl", hash = "sha256:ddef79fb382df40104a19bb7151b3b23e57c1778fcf857c71ceecd9bd264513f"},
+    {file = "scipy-1.18.1-cp314-cp314t-macosx_14_0_arm64.whl", hash = "sha256:0e82073ecc7acc6436fac4b31674109c7e1d3e596789767eda01258a8c9e8123"},
+    {file = "scipy-1.18.1-cp314-cp314t-macosx_14_0_x86_64.whl", hash = "sha256:8bcf3c1ba5d6456e2effd30fcbd3459b044d683fcdac79a2e6830f0bdf7de487"},
+    {file = "scipy-1.18.1-cp314-cp314t-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:cfbf154f2ba187f2ed6cce2639efff7d105f1140573642c0161615b6d91d6a87"},
+    {file = "scipy-1.18.1-cp314-cp314t-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:a1d33a7836f7ddc1993427966a0823468ec41bcbdb1a9f9942d1d7e57f803ba3"},
+    {file = "scipy-1.18.1-cp314-cp314t-musllinux_1_2_aarch64.whl", hash = "sha256:7f4b8bc363b6d65ee2152bec57568e3c52639bb34c46057b09857a307ed5e21d"},
+    {file = "scipy-1.18.1-cp314-cp314t-musllinux_1_2_x86_64.whl", hash = "sha256:11c423f1049c5755ad4409af52a9ada1cff96fe9b50795d4af3619f292901239"},
+    {file = "scipy-1.18.1-cp314-cp314t-win_amd64.whl", hash = "sha256:c24acac1e18912761c4700239bbc1fd32f615af690f1584d49b35859be51324d"},
+    {file = "scipy-1.18.1-cp314-cp314t-win_arm64.whl", hash = "sha256:9f2897bf7737392ad0d5213ea7b6add72a4edf5679b3153106aeb88b6507b3b9"},
+    {file = "scipy-1.18.1-cp315-cp315-macosx_10_15_x86_64.whl", hash = "sha256:eb0dfcf4e28a99c12c999744a2ff67c9b06200e20401c7c88186e33552a46331"},
+    {file = "scipy-1.18.1-cp315-cp315-macosx_12_0_arm64.whl", hash = "sha256:30f464bee641fa8e282577c7dce027308403213c6ca8270bba73285c91024bc5"},
+    {file = "scipy-1.18.1-cp315-cp315-macosx_14_0_arm64.whl", hash = "sha256:1bca3b943fc2567ea49cd02c99abde49da4d5178ec46f624bd8255cda8755beb"},
+    {file = "scipy-1.18.1-cp315-cp315-macosx_14_0_x86_64.whl", hash = "sha256:c9d18a33309122074ea483dd92dd444189166b8b2ec429fe9ed5ac73c7a0aa23"},
+    {file = "scipy-1.18.1-cp315-cp315-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:82f201b4c878551d48558337aab270d3c6cca5507b8737c8d8a608d234cccde0"},
+    {file = "scipy-1.18.1-cp315-cp315-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:0ac49ea97594532dd44b7136094d35f5440fa06e6d9c6384a74c01764df388c5"},
+    {file = "scipy-1.18.1-cp315-cp315-musllinux_1_2_aarch64.whl", hash = "sha256:ceb30a00ce7c92d459819443d29ca486d882b83fb6738bdcbb2a1cce94ac5daa"},
+    {file = "scipy-1.18.1-cp315-cp315-musllinux_1_2_x86_64.whl", hash = "sha256:f29633129f9fa7e88a3f0fca835de2d030bfc9643f7799e1a0c46cee24d38fc7"},
+    {file = "scipy-1.18.1-cp315-cp315-win_amd64.whl", hash = "sha256:92c14f5bdbfb6216315ce33e78080474082de8b3830122ba97809bfbe65f75c0"},
+    {file = "scipy-1.18.1-cp315-cp315-win_arm64.whl", hash = "sha256:e402cf31eb68f453dbb2d36fc6d722b33f24a55d68b2ae1d92fa6305ca71c298"},
+    {file = "scipy-1.18.1-cp315-cp315t-macosx_10_15_x86_64.whl", hash = "sha256:2a0b02f9fc46f8520330c23d45e6560db7e3a0d927232139427637f98943e11d"},
+    {file = "scipy-1.18.1-cp315-cp315t-macosx_12_0_arm64.whl", hash = "sha256:1d73131e358976663dd969e1fb4ed1404b815cd977eaaedc3b3a133ba2d81c35"},
+    {file = "scipy-1.18.1-cp315-cp315t-macosx_14_0_arm64.whl", hash = "sha256:bff0b729edd992766136b34e39cc76bc2fad905aa58897ee72a9cd000a6d8443"},
+    {file = "scipy-1.18.1-cp315-cp315t-macosx_14_0_x86_64.whl", hash = "sha256:10ac20c69d880f77f375db44c22e3e6a644f9fefa291d4cd2fb9790a89fc99fd"},
+    {file = "scipy-1.18.1-cp315-cp315t-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:33a834464fdabc0f26a45508df31b3cc5d028e04dbf6c5ed398541418e0a12fe"},
+    {file = "scipy-1.18.1-cp315-cp315t-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:49023963c193dacee096301452f223ee24d86ec5807f8df93c0f7221d119e305"},
+    {file = "scipy-1.18.1-cp315-cp315t-musllinux_1_2_aarch64.whl", hash = "sha256:d84a09d0dad90ba6525d8ac1c2334b33e64bf3ccfe9e841f02feb867a22681e4"},
+    {file = "scipy-1.18.1-cp315-cp315t-musllinux_1_2_x86_64.whl", hash = "sha256:179ce34a8d0fe273d8883ba59e17e052247d08973dfcb743ca52bb1cce2d60b0"},
+    {file = "scipy-1.18.1-cp315-cp315t-win_amd64.whl", hash = "sha256:5632e3ae3d09197c446310cd5187de63e28448ce22f0f67b2b93d97503c0c230"},
+    {file = "scipy-1.18.1-cp315-cp315t-win_arm64.whl", hash = "sha256:eda632a7981f69730d6281f451db9c1c370993a2c0d7ddb43e2a809a2862b83a"},
+    {file = "scipy-1.18.1.tar.gz", hash = "sha256:52c4b7422442aba924d03ad4019852b08a92e64ea187b933135687bfe2747307"},
+]
+
+[package.dependencies]
+numpy = ">=2.0.0,<2.8"
+
+[package.extras]
+dev = ["click (<8.3.0)", "cython-lint (>=0.12.2)", "mypy (==1.19.1)", "pycodestyle", "pyrefly (==0.63.0)", "ruff (>=0.12.0)", "spin", "types-psutil", "typing_extensions"]
+doc = ["intersphinx_registry", "jupyterlite-pyodide-kernel", "jupyterlite-sphinx (>=0.19.1)", "jupytext", "linkify-it-py", "matplotlib (>=3.5)", "myst-nb (>=1.2.0)", "numpydoc", "pooch", "pydata-sphinx-theme (>=0.15.2)", "sphinx (>=5.0.0,<8.2.0)", "sphinx-copybutton", "sphinx-design (>=0.4.0)", "tabulate"]
+test = ["Cython", "array-api-strict (>=2.3.1)", "asv", "gmpy2", "hypothesis (>=6.30)", "meson", "mpmath", "ninja ; sys_platform != \"emscripten\"", "pooch", "pytest (>=8.0.0)", "pytest-cov", "pytest-timeout", "pytest-xdist", "scikit-umfpack", "scipy-doctest (>=2.0.0)", "threadpoolctl"]
 
 [[package]]
 name = "sentinels"
@@ -3804,4 +3902,4 @@ light-curve = ["light-curve"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11, <4"
-content-hash = "7a439f64d72145c5d2e61202ac5f99cdc3986e6a0f160a402e22fdf3ff38c657"
+content-hash = "298d34e2aaa7eed3b5e2869688f7c6dc4c8a8389ebf741816945b8db121d721e"
