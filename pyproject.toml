@@ -78,6 +78,7 @@ relative_files = true
 [tool.pytest.ini_options]
 minversion = "6.0"
 addopts = "--showlocals -ra"
+asyncio_default_fixture_loop_scope = "function"
 filterwarnings = [
     "error",
     # pulled in by matplotlib
